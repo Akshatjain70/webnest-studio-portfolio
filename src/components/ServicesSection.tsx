@@ -6,22 +6,22 @@ import serviceRedesign from "@/assets/service-redesign.jpg";
 const services = [
   {
     title: "Website Development",
-    description: "Aapke business ke liye modern, fast aur responsive website banayenge jo customers ko impress kare.",
+    description: "We build modern, fast, and responsive websites for your business that impress your customers.",
     image: serviceWebsite,
   },
   {
     title: "Landing Page Design",
-    description: "High-converting landing pages jo aapke leads aur sales ko boost kare — clean aur professional.",
+    description: "High-converting landing pages that boost your leads and sales — clean and professional.",
     image: serviceLanding,
   },
   {
     title: "E-commerce Website",
-    description: "Online store banaiye apne products ke liye — payment integration, cart aur sab kuch ready!",
+    description: "Set up your own online store with payment integration, shopping cart, and everything you need!",
     image: serviceEcommerce,
   },
   {
     title: "Website Redesign",
-    description: "Purani website ko naya modern look dein — faster, better aur bilkul fresh design.",
+    description: "Give your old website a fresh, modern look — faster, better, and completely redesigned.",
     image: serviceRedesign,
   },
 ];
@@ -34,10 +34,10 @@ const ServicesSection = () => {
         <div className="text-center mb-16">
           <span className="text-sm font-semibold gradient-text uppercase tracking-wider">Our Services</span>
           <h2 className="font-display text-3xl md:text-4xl font-bold mt-3">
-            Hum Kya Karte Hain? 🛠️
+            What We Do 🛠️
           </h2>
           <p className="text-muted-foreground mt-3 max-w-lg mx-auto">
-            Har business ke liye professional website — affordable price mein.
+            Professional websites for every business — at affordable prices.
           </p>
         </div>
 
