@@ -14,12 +14,12 @@ const AboutSection = () => {
         <div className="max-w-3xl mx-auto text-center mb-16">
           <span className="text-sm font-semibold gradient-text uppercase tracking-wider">About Us</span>
           <h2 className="font-display text-3xl md:text-4xl font-bold mt-3 mb-6">
-            Hi, I'm the Developer Behind WebNest Studio 👋
+           Hi, I'm the Developer Behind WebNest Studio 👋
           </h2>
           <p className="text-muted-foreground text-lg leading-relaxed">
-            Main ek passionate web developer hoon jo small businesses aur startups ko online grow karne mein help karta hoon. 
-            Mera goal hai — affordable price mein world-class websites banana jo aapke business ko next level pe le jaaye. 
-            Har project mein main apna best deta hoon, kyunki aapki success hi meri success hai! 💪
+            I'm a passionate web developer who helps small businesses and startups grow online. 
+            My goal is simple — to build world-class websites at affordable prices that take your business to the next level. 
+            I put my best into every project, because your success is my success! 💪
           </p>
         </div>
 

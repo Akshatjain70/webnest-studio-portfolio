@@ -27,7 +27,7 @@ const ContactSection = () => {
             Let's Build Something Amazing 🤝
           </h2>
           <p className="text-muted-foreground mt-3">
-            Apna project discuss karo — hum ready hain!
+            Tell us about your project — we're ready to help!
           </p>
         </div>
 
@@ -35,35 +35,35 @@ const ContactSection = () => {
           {/* Form */}
           <form onSubmit={handleWhatsApp} className="space-y-5 animate-fade-up">
             <div>
-              <label className="text-sm font-medium mb-1.5 block">Name</label>
+              <label className="text-sm font-medium mb-1.5 block">Your Name</label>
               <input
                 type="text"
                 required
                 value={name}
                 onChange={(e) => setName(e.target.value)}
-                placeholder="Aapka naam"
+                placeholder="Your name"
                 className="w-full px-4 py-3 rounded-xl bg-card border border-border text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all"
               />
             </div>
             <div>
-              <label className="text-sm font-medium mb-1.5 block">Email</label>
+              <label className="text-sm font-medium mb-1.5 block">Your Email</label>
               <input
                 type="email"
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="aapka@email.com"
+                placeholder="you@email.com"
                 className="w-full px-4 py-3 rounded-xl bg-card border border-border text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all"
               />
             </div>
             <div>
-              <label className="text-sm font-medium mb-1.5 block">Message</label>
+              <label className="text-sm font-medium mb-1.5 block">Your Message</label>
               <textarea
                 required
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 rows={4}
-                placeholder="Apna project describe karein..."
+                placeholder="Tell us about your project..."
                 className="w-full px-4 py-3 rounded-xl bg-card border border-border text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all resize-none"
               />
             </div>

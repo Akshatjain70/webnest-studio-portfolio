@@ -33,10 +33,10 @@ const PortfolioSection = () => {
         <div className="text-center mb-16">
           <span className="text-sm font-semibold gradient-text uppercase tracking-wider">Portfolio</span>
           <h2 className="font-display text-3xl md:text-4xl font-bold mt-3">
-            Humara Kaam Dekho 🎨
+            See Our Work 🎨
           </h2>
           <p className="text-muted-foreground mt-3 max-w-lg mx-auto">
-            Real projects, real results — check karo humara recent work.
+            Real projects, real results — check out our recent work.
           </p>
         </div>
 
