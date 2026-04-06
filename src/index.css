@@ -1,9 +1,12 @@
+/* ✅ Always keep import at top */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ✅ Tailwind layers */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
-
+/* ✅ Base styles */
 @layer base {
   :root {
     --background: 230 25% 7%;
@@ -36,28 +39,21 @@
 
     --radius: 0.75rem;
 
+    /* Custom colors */
     --neon-blue: 220 90% 56%;
     --neon-purple: 270 60% 55%;
     --neon-glow: 0 0 20px hsl(220 90% 56% / 0.4), 0 0 40px hsl(270 60% 55% / 0.2);
+
+    /* Gradients */
     --gradient-primary: linear-gradient(135deg, hsl(220 90% 56%), hsl(270 60% 55%));
     --gradient-hero: linear-gradient(135deg, hsl(230 25% 7%), hsl(230 20% 12%), hsl(250 20% 12%));
     --gradient-card: linear-gradient(145deg, hsl(230 20% 13%), hsl(230 20% 9%));
 
+    /* Fonts */
     --font-display: 'Space Grotesk', sans-serif;
     --font-body: 'Inter', sans-serif;
-
-    --sidebar-background: 230 25% 7%;
-    --sidebar-foreground: 220 20% 92%;
-    --sidebar-primary: 220 90% 56%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 270 60% 55%;
-    --sidebar-accent-foreground: 0 0% 100%;
-    --sidebar-border: 230 15% 20%;
-    --sidebar-ring: 220 90% 56%;
   }
-}
 
-@layer base {
   * {
     @apply border-border;
   }
@@ -76,6 +72,7 @@
   }
 }
 
+/* ✅ Utilities */
 @layer utilities {
   .gradient-text {
     @apply bg-clip-text text-transparent;
@@ -115,6 +112,7 @@
 
   .card-hover:hover {
     transform: translateY(-6px);
-    box-shadow: 0 10px 40px hsl(220 90% 56% / 0.15), 0 0 20px hsl(270 60% 55% / 0.1);
+    box-shadow: 0 10px 40px hsl(220 90% 56% / 0.15),
+                0 0 20px hsl(270 60% 55% / 0.1);
   }
 }

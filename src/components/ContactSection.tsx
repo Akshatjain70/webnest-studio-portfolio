@@ -75,13 +75,6 @@ const ContactSection = () => {
               >
                 <MessageCircle size={18} /> Send via WhatsApp
               </button>
-              <button
-                type="button"
-                onClick={handleEmail}
-                className="border border-border bg-card text-foreground px-6 py-3 rounded-xl font-semibold hover:bg-muted/50 transition-all inline-flex items-center justify-center gap-2 flex-1"
-              >
-                <Send size={18} /> Send via Email
-              </button>
             </div>
           </form>
 
